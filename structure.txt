@@ -1,0 +1,37 @@
+1. Project features
+- Register college buses.
+- Register bus drivers.
+- Create and manage bus routes.
+- Register students for transportation.
+- Allocate students to buses.
+- Prevent bus seat capacity from being exceeded.
+- Prevent duplicate student allocations.
+- Record transport fee payments.
+- Track pending and completed payments.
+- Transfer students between buses.
+- View bus-wise student lists.
+- Generate transport dashboard.
+- Export student transport reports to CSV.
+
+2. Folder structure
+College_Transport_Management/
+│
+├── data/
+│   ├── buses.json
+│   ├── drivers.json
+│   ├── routes.json
+│   ├── students.json
+│   ├── allocations.json
+│   └── payments.json
+│
+├── services/
+│   ├── __init__.py
+│   ├── storage.py
+│   └── transport_manager.py
+│
+├── exports/
+│
+├── main.py
+├── requirements.txt
+├── .gitignore
+└── README.md
